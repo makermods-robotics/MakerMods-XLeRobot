@@ -1,10 +1,12 @@
 # XLeRobot Upgraded Hardware - by MakerMods
 
+> **Discontinued.** MakerMods no longer sells XLeRobot. The hardware files remain available in this repository. For a two-arm setup, see the [Maker Arm Station](https://www.makermods.ai/maker-arm-station). For a low-cost start, see the [SO-101 Bimanual Kit](https://www.makermods.ai/so101-buy).
+
 **Redesigned 3D-printed structure, stronger wheel base, quick-release powerbank mounts, and organized electronics** for the [XLeRobot](https://github.com/Vector-Wangel/XLeRobot) bimanual mobile robot.
 
 Drop-in compatible with [LeRobot](https://github.com/huggingface/lerobot), no software changes needed.
 
-Built by [MakerMods](https://makermods.ai) in collaboration with Vector Wang (original XLeRobot author). Available **pre-assembled** or as a **curated kit** (coming soon) at [makermods.ai](https://makermods.ai/xlerobot).
+Built by [MakerMods](https://makermods.ai) in collaboration with Vector Wang (original XLeRobot author).
 
 
 
@@ -18,19 +20,8 @@ Built by [MakerMods](https://makermods.ai) in collaboration with Vector Wang (or
 - **Redesigned structural parts** -- two-part neck, bearing-supported wheel modules, quick-release power bank mount, organized hub and driver board enclosures. Only the head and SO-101 arm servo mounts are stock.
 - **Print-tested `.3mf`** -- one Bambu Studio project (P1S / P2S / H2S / H2D, Esun PLA+) with labeled plates, supports, and settings -- the same file we use internally.
 - **Hackathon-proven** -- deployed **25 upgraded XLeRobots** for contestants at the Shenzhen MakerMods Physical AI x OpenClaw Hackathon; all units ran successfully throughout the event.
-- **Pre-assembled or DIY** -- **pre-built** skips ~two full days of assembly; you run our **auto-calibration script** at setup. **Kit** with MakerMods-sourced parts **coming soon** -- see [Buy Pre-Assembled](#buy-pre-assembled).
 - **Works directly with [XLeRobot](https://github.com/Vector-Wangel/XLeRobot) and [LeRobot](https://github.com/huggingface/lerobot)** -- clone the existing repos and follow their setup guides as-is; no fork, no patches, no custom firmware.
-- **Updates** -- [makermods.ai](https://makermods.ai) and [Discord](https://discord.gg/pKsm95Qt) for kit news and build support.
-
-## Buy Pre-Assembled
-
-Want your XLeRobot **running without ~two full days of mechanical assembly**? MakerMods sells an **assembled** unit so you can get to bring-up, software, and experiments much faster than a from-scratch DIY build.
-
-**Calibration:** We **do not** advertise "fully calibrated out of the box." After unboxing, you run our **auto-calibration** workflow (script) -- it's designed to be **quick and repeatable** on your bench.
-
-**[Buy pre-assembled at makermods.ai/xlerobot -->](https://makermods.ai/xlerobot)**
-
-> **Kit (coming soon):** If you **enjoy the assembly**, we're launching a **kit** on [makermods.ai](https://makermods.ai) soon. It uses **MakerMods-curated** components so we can **stand behind part quality** and **save you the time** of sourcing every BOM line yourself versus retail-hunting each item.
+- **Build support** -- join the MakerMods [Discord](https://discord.gg/HpXj3ynhhF).
 
 ---
 
@@ -214,7 +205,7 @@ Goal: end with **teleoperation or simulation running**, not just a cloned repo.
 
 1. **Choose your path**
    - **DIY:** slice and print from the **master `.3mf`** in [`/3mf`](./3mf) (Bambu **H2S / P2S**, **Esun PLA+** -- see [3D Printed Parts](#3d-printed-parts)), source the [BOM](#bill-of-materials), and assemble.
-   - **Fast path:** [buy pre-assembled](https://makermods.ai/xlerobot) and skip roughly **two days** of assembly; then run **auto-calibration** with our script.
+   - **Already have an assembled XLeRobot?** Continue with workstation setup below, then run the auto-calibration script after connecting the hardware.
 2. **Prepare a workstation** -- Ubuntu or macOS per upstream docs; GPU optional for sim, required for some local training paths.
 3. **Install XLeRobot software** -- clone the [XLeRobot repository](https://github.com/Vector-Wangel/XLeRobot) and follow its [documentation](https://xlerobot.readthedocs.io/) for environment setup and dependencies. No extra steps are needed for the upgraded hardware -- the existing install instructions apply as-is.
 4. **Connect hardware (physical robot)** -- power, USB hubs, and servo buses as per your wiring checklist; fix any cable strain before first motion.
@@ -249,7 +240,6 @@ Hardware components list (**excluding compute and shipping**).
 | Caster wheels (without coupler) | 3 units | 3 units |
 | Screws and nuts (M3 series) | 1 set | 1 set |
 
-**Estimated DIY materials total:** We haven't verified the latest component prices, but Vector Wang's original XLeRobot estimate was **~$600 USD** -- excluding compute, power banks, 3M grip tape, TPU grippers, USB hubs, assembly costs, and shipping. Note that **Feetech servo prices have increased** since that estimate, so expect the actual total to be higher. Sum the table above at your purchase links for a current number.
 
 ### 3D Printed Parts
 
@@ -279,7 +269,7 @@ Start a thread in **[Discord](https://discord.gg/pKsm95Qt)** for larger proposal
 
 ## About MakerMods
 
-[MakerMods](https://makermods.ai) builds tools that make robotics and embodied AI accessible -- from **pre-assembled robots** and (soon) **curated kits** to **software** and **community** (see [Discord](https://discord.gg/pKsm95Qt)).
+[MakerMods](https://makermods.ai) builds robot arms and software for robotics.
 
 ## Acknowledgments
 

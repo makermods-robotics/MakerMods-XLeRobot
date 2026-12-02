@@ -1,10 +1,12 @@
 # XLeRobot 硬件升级版 - 由 MakerMods 提供
 
+> **已停售。** MakerMods 已停止销售 XLeRobot。本仓库仍提供硬件文件。需要双臂工作站可参考 [Maker Arm Station](https://www.makermods.ai/maker-arm-station)，低成本入门可选择 [SO-101 Bimanual Kit](https://www.makermods.ai/so101-buy)。
+
 **重新设计的 3D 打印结构、更强固的轮式底盘、快拆式电源支架以及整洁的电子设备布线方案**，专为 [XLeRobot](https://github.com/Vector-Wangel/XLeRobot) 双臂移动机器人打造。
 
 本升级版与 [LeRobot](https://github.com/huggingface/lerobot) 完全兼容，**无需修改任何软件代码**。
 
-由 [MakerMods](https://makermods.ai) 与 XLeRobot 原作者 Vector Wang 合作开发。您可以从 [makermods.ai](https://makermods.ai/xlerobot) 购买**预组装成品**或**精选套件**（即将推出）。
+由 [MakerMods](https://makermods.ai) 与 XLeRobot 原作者 Vector Wang 合作开发。
 
 <div align="center">
   <img src="assets/images/hero_shot_17_04_02_18.png" alt="MakerMods XLeRobot Hardware Upgrade" width="85%"/>
@@ -16,21 +18,8 @@
 - **重新设计的结构件** —— 包括两段式颈部、带轴承支撑的轮组模块、快拆式移动电源支架、集成的集线器（Hub）及驱动板外壳。仅保留了原版的头部和 SO-101 机械臂舵机支座。
 - **经过打印验证的 `.3mf` 文件** —— 提供一个完整的 Bambu Studio 项目文件（适配 P1S / P2S / H2S / H2D 等机型，使用 Esun PLA+），包含标注清晰的打印板、支撑和工艺设置 —— 这与我们内部生产使用的文件完全一致。
 - **黑客松实战验证** —— 在深圳举办的 MakerMods Physical AI x OpenClaw 黑客松中，现场部署了 **25 台升级版 XLeRobot** 供参赛者使用，所有设备在整个活动期间运行稳定。
-- **成品或 DIY 可选** —— **成品**可节省约两天的组装时间，收货后仅需运行我们的**自动校准脚本**。使用精选零件的**套件**即将推出 —— 详见[购买预组装成品](#购买预组装成品)。
 - **原生支持 [XLeRobot](https://github.com/Vector-Wangel/XLeRobot) 和 [LeRobot](https://github.com/huggingface/lerobot)** —— 直接克隆现有仓库并遵循其设置指南即可；无需 Fork、无需补丁，也无需自定义固件。
-- **更新动态** —— 访问 [makermods.ai](https://makermods.ai) 或加入 [Discord](https://discord.gg/pKsm95Qt) 获取套件新闻和技术支持。
-
----
-
-## 购买预组装成品
-
-想要让您的 XLeRobot **跳过约两天的机械组装过程直接运行**吗？MakerMods 提供**成品机**销售，让您可以比从零开始 DIY 更快地进入调试、软件开发和实验阶段。
-
-**关于校准：** 我们**不**宣称“开箱即用且完全校准”。拆封后，您需要运行我们的**自动校准**工作流（脚本）—— 该设计旨在让您在工作台上能快速且重复地完成校准。
-
-**[在 makermods.ai/xlerobot 购买预组装成品 -->](https://makermods.ai/xlerobot)**
-
-> **套件（即将推出）：** 如果您**享受组装过程**，我们即将在 [makermods.ai](https://makermods.ai) 上推出**套件**。它采用 MakerMods 精选组件，确保零件质量，为您节省逐一寻找物料清单（BOM）的时间。
+- 遇到组装问题，可在 [Discord](https://discord.gg/HpXj3ynhhF) 上交流。
 
 ---
 
@@ -219,7 +208,7 @@
 
 1. **选择您的路径**
    - **DIY:** 从 [`/3mf`](./3mf) 目录下的 **master `.3mf`** 进行切片和打印（Bambu **H2S / P2S**, **Esun PLA+** —— 详见 [3D 打印零件](#3d-打印零件)），采购 [BOM](#物料清单) 零件并组装。
-   - **快速路径:** [购买预组装成品](https://makermods.ai/xlerobot) 并跳过约 **两天** 的组装时间；然后运行我们的脚本进行 **自动校准**。
+   - **已有组装好的 XLeRobot：** 继续下方的工作站设置，连接硬件后运行自动校准脚本。
 2. **准备工作站** —— 根据原版文档准备 Ubuntu 或 macOS；仿真可选 GPU，本地训练则必须配备 GPU。
 3. **安装 XLeRobot 软件** —— 克隆 [XLeRobot 仓库](https://github.com/Vector-Wangel/XLeRobot) 并遵循其 [文档](https://xlerobot.readthedocs.io/) 进行环境配置。本升级硬件无需额外软件步骤。
 4. **连接硬件 (实体机器人)** —— 根据接线清单连接电源、USB 集线器和舵机总线；在第一次动作前固定好所有受力线缆。
@@ -256,7 +245,6 @@
 | 脚轮 (不含联轴器) | 3 个 | 3 个 |
 | 螺丝与螺母 (M3 系列) | 1 套 | 1 套 |
 
-**DIY 材料估算总价：** 我们尚未核实最新的零件价格，但 Vector Wang 最初对 XLeRobot 的估算约为 **~$600 USD**（不含计算单元、移动电源、3M 胶带、TPU 夹爪、USB Hub、组装成本及运费）。请注意，自该估算以来 **飞特 (Feetech) 舵机价格有所上涨**，实际总价可能会更高。
 
 ---
 
@@ -290,7 +278,7 @@
 
 ## 关于 MakerMods
 
-[MakerMods](https://makermods.ai) 致力于打造让机器人和具身智能触手可及的工具 —— 从**预组装机器人**和（即将推出的）**精选套件**，到**软件**和**社区**。
+[MakerMods](https://makermods.ai) 开发机械臂及配套软件。
 
 ---
 
